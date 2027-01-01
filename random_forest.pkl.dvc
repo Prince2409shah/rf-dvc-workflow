@@ -1,5 +1,5 @@
 outs:
-- md5: e649379967568fbb5329197e0b6338ba
-  size: 208385
+- md5: 2687e01f71bce47fe42b1ef23fcb81d1
+  size: 429585
   hash: md5
   path: random_forest.pkl
